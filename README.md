@@ -4,7 +4,7 @@
 
 SKYCRED is a single-page, CRED-styled weather lookup. Type a city — or tap one of ten popular cities — and get current conditions on a dark, premium “credit card” with a plain-language weather mood, plus the raw API response for anyone who wants to look under the hood.
 
-**Live app:** _link added after deployment_  
+**Live app:** https://skycred-weather-six.vercel.app  
 **Repo:** https://github.com/auroraborealis0521-web/weather-app
 
 ---
