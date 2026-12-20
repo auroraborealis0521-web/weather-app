@@ -1,0 +1,13 @@
+# Do not upload local secrets or tooling artifacts to Vercel.
+.env
+.env.*
+.git
+.gitignore
+.vercelignore
+.vercel
+.chrome-profile
+screenshots
+tests
+node_modules
+README.md
+*.log
